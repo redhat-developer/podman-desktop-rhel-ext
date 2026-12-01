@@ -179,8 +179,8 @@ importers:
   .:
     dependencies:
       '@crc-org/macadam.js':
-        specifier: 0.11.0-next.202611241646-fa615d5
-        version: 0.11.0-next.202611241646-fa615d5
+        specifier: 0.11.0-next.202611270117-bfda670
+        version: 0.11.0-next.202611270117-bfda670
       '@podman-desktop/api':
         specifier: 1.31.0
         version: 1.31.0
@@ -330,8 +330,8 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@crc-org/macadam.js@0.11.0-next.202611241646-fa615d5':
-    resolution: {integrity: sha512-nUUSZy26ostN/ZXUac1sck2M1XlGH2IXsM+e5205sOkS54ATscJtnQjmGOotkhoN7kyqdVWi5J22Sv9QWAAnRw==}
+  '@crc-org/macadam.js@0.11.0-next.202611270117-bfda670':
+    resolution: {integrity: sha512-7AJxW4O/dYrj8sAUYW7IizFuS49U/9pKiifV5vSUmgLLvvcw7gHlEfVHhVt4DcIh37d5+4ydjrRIn5MF45I+Ug==}
 
   '@csstools/color-helpers@5.1.0':
     resolution: {integrity: sha512-S11EXWJyy0Mz5SYvRmY8nJYTFFd1LCNV+7cXyAgQtOOuzb4EsgfqDufL+9esx72/eLhsRdGZwaldu/h+E4t4BA==}
@@ -2602,7 +2602,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@crc-org/macadam.js@0.11.0-next.202611241646-fa615d5':
+  '@crc-org/macadam.js@0.11.0-next.202611270117-bfda670':
     dependencies:
       '@podman-desktop/api': 1.31.0
       semver: 7.8.6
