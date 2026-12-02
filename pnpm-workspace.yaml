@@ -11,6 +11,7 @@ overrides:
   fast-uri@^3: ^3.1.9
   fast-uri@^4: ^4.1.3
   source-map-js@^1: ^1.2.2
+  ws@^8: ^8.23.1
 minimumReleaseAge: 1440
 minimumReleaseAgeExclude:
   - '@podman-desktop/tests-playwright'
